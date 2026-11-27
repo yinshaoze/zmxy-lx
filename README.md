@@ -1,7 +1,12 @@
 <h1 align=center>造梦西游3 离线版启动器</h1>
 
+## 此项目已不再维护，请看[新项目](https://github.com/yinshaoze/Zmxy-offline)
+
 > [!NOTE]
 > 本项目仅满足个人学习交流，不保证任何有效性。
+
+
+
 
 ## 简介
 
